@@ -117,7 +117,7 @@ const styles = {
   },
   linkActive: {
     color: "#010202",
-    backgroundColor: "#1c2128",
+    backgroundColor: "#f5f9ff",
   },
   right: {
     display: "flex",
